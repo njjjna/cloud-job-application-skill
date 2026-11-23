@@ -1,0 +1,17 @@
+{
+  "confirmed": true,
+  "facts": {
+    "name": "示例候选人",
+    "email": "candidate@example.invalid",
+    "education": "硕士"
+  },
+  "sources": {
+    "name": "fictional sample",
+    "email": "fictional sample",
+    "education": "fictional sample"
+  },
+  "attachments": {
+    "data": "data-resume.pdf",
+    "product": "product-resume.pdf"
+  }
+}

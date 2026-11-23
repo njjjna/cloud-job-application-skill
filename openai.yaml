@@ -1,0 +1,14 @@
+interface:
+  display_name: 云端网申助手
+  short_description: Resume intake, cloud login handoff and reviewed job forms
+  default_prompt: Use $apply-jobs-cloud to prepare my resume, open a cloud browser
+    for my login, and fill a job application for review.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
